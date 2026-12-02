@@ -3,7 +3,7 @@
 
 An interactive Power BI report analysing 1,382 crypto hacks (2011–2026): how much was stolen, how much was recovered, and where the losses concentrate.
 
-![Overview](images/page1_overview.png)
+![Overview](images/page1_overview.jpeg)
 
 ## Key findings
 - $28B gross loss, $2B recovered (8.6% recovery rate)
@@ -27,11 +27,9 @@ The bridge table is many-to-many, so a hack touching several chains is counted o
 ## Notable DAX
 See [dax/measures.md](dax/measures.md): Recovery Rate %, Top 10 Share %, Skew (Mean ÷ Median), Gross Loss YoY %, and the HTML flip-card measures.
 
-## Data
-Source: [name + link]. [licence note]
 
 ## Caveat
 The largest incident (2026) heavily influences totals; filter it out with the Year slicer to see the historical picture.
 
 ## Author
-Daniel · [LinkedIn] · [Portfolio]
+Daniel.
