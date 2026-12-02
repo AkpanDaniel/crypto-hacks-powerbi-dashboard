@@ -3,7 +3,7 @@
 
 An interactive Power BI report analysing 1,382 crypto hacks (2011–2026): how much was stolen, how much was recovered, and where the losses concentrate.
 
-![Overview](images/page1_overview.jpeg)
+![Overview](images/page1_overview.jpg)
 
 ## Key findings
 - $28B gross loss, $2B recovered (8.6% recovery rate)
